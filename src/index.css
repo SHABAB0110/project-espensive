@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 30% 98%;
+    --foreground: 215 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 12%;
+
+    --primary: 190 85% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 30% 96%;
+    --secondary-foreground: 215 25% 12%;
+
+    --muted: 210 30% 94%;
+    --muted-foreground: 215 16% 46%;
+
+    --accent: 165 75% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 214 30% 90%;
+    --input: 214 30% 90%;
+    --ring: 190 85% 42%;
+
+    --radius: 0.75rem;
+
+    --gradient-primary: linear-gradient(135deg, hsl(190 85% 42%), hsl(195 90% 55%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(210 30% 98%));
+    --shadow-sm: 0 2px 8px -2px hsl(215 25% 12% / 0.08);
+    --shadow-md: 0 4px 16px -4px hsl(215 25% 12% / 0.12);
+    --shadow-lg: 0 12px 32px -8px hsl(215 25% 12% / 0.18);
+  }
+
+  .dark {
+    --background: 215 30% 8%;
+    --foreground: 210 30% 98%;
+
+    --card: 215 28% 12%;
+    --card-foreground: 210 30% 98%;
+
+    --popover: 215 28% 12%;
+    --popover-foreground: 210 30% 98%;
+
+    --primary: 190 85% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 25% 16%;
+    --secondary-foreground: 210 30% 98%;
+
+    --muted: 215 25% 18%;
+    --muted-foreground: 215 16% 60%;
+
+    --accent: 165 75% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 215 25% 20%;
+    --input: 215 25% 20%;
+    --ring: 190 85% 48%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(190 85% 48%), hsl(195 90% 60%));
+    --gradient-card: linear-gradient(145deg, hsl(215 28% 12%), hsl(215 30% 14%));
+    --shadow-sm: 0 2px 8px -2px hsl(0 0% 0% / 0.2);
+    --shadow-md: 0 4px 16px -4px hsl(0 0% 0% / 0.3);
+    --shadow-lg: 0 12px 32px -8px hsl(0 0% 0% / 0.4);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
